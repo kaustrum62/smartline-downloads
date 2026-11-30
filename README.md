@@ -1,5 +1,5 @@
 # SmartLine downloads
 
-[Download SmartLine 0.15.17 for Windows x64](https://github.com/kaustrum62/smartline-downloads/releases/download/v0.15.17/SmartLine-0.15.17-Setup-x64-unsigned.exe)
+[Download SmartLine 0.15.18 for Windows x64](https://github.com/kaustrum62/smartline-downloads/releases/download/v0.15.18/SmartLine-0.15.18-Setup-x64-unsigned.exe)
 
-No GitHub sign-in is required. See the [release notes](https://github.com/kaustrum62/smartline-downloads/releases/tag/v0.15.17) and [SHA-256 checksum](https://github.com/kaustrum62/smartline-downloads/releases/download/v0.15.17/SmartLine-0.15.17-Setup-x64-unsigned.exe.sha256).
+No GitHub sign-in is required. See the [release notes](https://github.com/kaustrum62/smartline-downloads/releases/tag/v0.15.18) and [SHA-256 checksum](https://github.com/kaustrum62/smartline-downloads/releases/download/v0.15.18/SmartLine-0.15.18-Setup-x64-unsigned.exe.sha256).
